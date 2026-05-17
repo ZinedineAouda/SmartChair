@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "category": "High Movement",
+    "title": "Weighted Lap Pad",
+    "description": "Provide a small weighted lap pad to provide grounding and sensory input, helping the child remain settled during the session.",
+    "tags": ["Sensory", "Grounding"]
+  },
+  {
+    "id": 2,
+    "category": "High Movement",
+    "title": "Fidget Substitution",
+    "description": "Introduce a silent fidget toy (squishy ball or tangle) to redirect excessive physical movement into a focused tactile activity.",
+    "tags": ["Tactile", "Focus"]
+  },
+  {
+    "id": 3,
+    "category": "High Stress",
+    "title": "Deep Breathing Exercise",
+    "description": "Pause the session and guide the child through 'Square Breathing' or 'Balloon Breathing' to lower heart rate and normalize sweat response.",
+    "tags": ["Relaxation", "Breathing"]
+  },
+  {
+    "id": 4,
+    "category": "High Stress",
+    "title": "Calm Down Corner",
+    "description": "Invite the child to a designated soft area of the room with dim lighting to reduce environmental stressors and autonomic arousal.",
+    "tags": ["Environment", "Calm"]
+  },
+  {
+    "id": 5,
+    "category": "Low Engagement",
+    "title": "Interactive Storytelling",
+    "description": "Switch from direct questioning to using puppets or dolls to act out scenarios, increasing the child's interest and participation.",
+    "tags": ["Play", "Creative"]
+  },
+  {
+    "id": 6,
+    "category": "Low Engagement",
+    "title": "Choice-Based Activity",
+    "description": "Offer the child two distinct therapeutic games to choose from, empowering them and increasing their motivation to participate.",
+    "tags": ["Empowerment", "Choice"]
+  },
+  {
+    "id": 7,
+    "category": "Anxiety",
+    "title": "Positive Reinforcement",
+    "description": "Use specific verbal praise or a sticker chart to acknowledge the child's bravery in discussing difficult topics.",
+    "tags": ["Validation", "Praise"]
+  },
+  {
+    "id": 8,
+    "category": "Anxiety",
+    "title": "Safe Space Visualization",
+    "description": "Guide the child to imagine a safe, happy place where they feel completely protected, reducing immediate feelings of panic.",
+    "tags": ["Mental", "Visualization"]
+  }
+]
